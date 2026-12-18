@@ -54,4 +54,6 @@ n8n Quickstart – n8n Academy
 
 - GitHub: https://github.com/Ghodketanvi
 - Email: ghodketanvi3002@gmail.com
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: 
+ www.linkedin.com/in/ghodke-tanvi
+
