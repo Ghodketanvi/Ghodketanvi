@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tanvi Ghodke 👋
 
-<!--
-**Ghodketanvi/Ghodketanvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Automation Engineer** focused on Generative AI, n8n, and Python. I'm a 2026 B.Tech Computer Science graduate specializing in Artificial Intelligence, and I enjoy building practical AI-powered tools and automation workflows.
 
-Here are some ideas to get you started:
+## Areas of interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Generative AI and AI-powered applications
+- Workflow automation with n8n
+- Python development
+
+## Selected projects
+
+- [RAG Pipeline Chatbot](https://github.com/Ghodketanvi/RAG--Pipeline-chatbot)
+- [Customer Support Workflow](https://github.com/Ghodketanvi/customer---support--workflow)
+- [Email Summary Agent](https://github.com/Ghodketanvi/Email-Summary-Agent)
+
+## Find me
+
+- [GitHub](https://github.com/Ghodketanvi)
